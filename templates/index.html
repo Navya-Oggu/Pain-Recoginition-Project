@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>🔬 Physiological Pain Recognition</h2>
+<p>Enter extracted features from EDA/ECG signals:</p>
+<form method="POST" action="/predict">
+    <input placeholder="EDA Mean (e.g. 1.2)" step="0.01" name="eda_mean" required>
+    <input placeholder="EDA Std (e.g. 0.8)" step="0.01" name="eda_std" required>
+    <input placeholder="EDA Peaks ratio (e.g. 3.5)" step="0.01" name="eda_peaks" required>
+    <input placeholder="ECG HR Mean (e.g. 95)" name="ecg_hr_mean" required>
+    <input placeholder="ECG RMSSD (e.g. 50)" step="0.01" name="ecg_rmssd" required>
+    <button>Predict Pain/No Pain</button>
+</form>
+<p><a href="/logout">Logout</a></p>
+{% endblock %}

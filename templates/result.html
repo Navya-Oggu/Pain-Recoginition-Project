@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="result {{ 'pain' if result == 'PAIN' else 'no-pain' }}">
+    <h1>{{ result }}</h1>
+    <p>Confidence: <strong>{{ prob }}</strong></p>
+</div>
+<p><a href="/">← New Prediction</a></p>
+{% endblock %}
